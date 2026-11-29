@@ -248,5 +248,7 @@ Staff: order and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
